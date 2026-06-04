@@ -1,0 +1,117 @@
+<html>
+<head>
+    <title>Bootstrap 5 Crash Course</title>
+    
+    <style>
+        [class*="container"] {
+            margin-top: 1rem;
+            background-color: white;
+        }
+        [class*="col-md-8"] {
+            background-color: white;
+            color: #000000;
+        }
+    </style>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+<body>
+    <div class="container-md"></div>
+    <div class="container" style="text-align: left;">
+        <h1>Buttons</h1>
+        <button type="button" class="btn btn-primary">Primary</button>
+        <button type="button" class="btn btn-secondary">Secondary</button>
+        <button type="button" class="btn btn-success">Success</button>
+        <button type="button" class="btn btn-danger">Danger</button>
+        <button type="button" class="btn btn-warning">Warning</button>
+        <button type="button" class="btn btn-info">Info</button>
+        <button type="button" class="btn btn-light">Light</button>
+        <button type="button" class="btn btn-dark">Dark</button>
+
+        <button type="button" class="btn btn-link">Link</button>
+
+        <button type="button" class="btn btn-lg btn-outline-primary">Primary</button>
+        <button type="button" class="btn btn-outline-secondary">Secondary</button>
+        <button type="button" class="btn btn-outline-success">Success</button>
+        <button type="button" class="btn btn-outline-danger">Danger</button>
+        <button type="button" class="btn btn-outline-warning">Warning</button>
+        <button type="button" class="btn btn-outline-info">Info</button>
+        <button type="button" class="btn btn-outline-light">Light</button>
+        <button type="button" class="btn btn-outline-dark">Dark</button>
+
+        <button type="button" class="btn btn-outline-primary btn-lg">Primary XL</button>
+        <button type="button" class="btn btn-outline-primary">Primary</button>
+        <button type="button" class="btn btn-outline-primary btn-sm">Primary sm</button>
+        
+        <hr>
+        <h1>Cards</h1>
+
+        <p style= "text-align: left">Card size controlled by styles: </p>
+
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <p style="color: #000000; text-align: center;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate.</p>
+            </div>
+        </div>
+        <br>
+        <p>Card size controlled with an bootstrap grid: </p>
+    
+        <div class="row">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <p style="color: #000000; text-align: center;"
+                    >Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate. Voluptas, quisquam. Doloribus, voluptate.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+    <div class="card my-3" style="width: 18rem">
+    <img class="card-img-top" src="https://mdbootstrap.com/img/Marketing/mdb-press-pack/mdb-dark.jpg" alt="Card image cap">
+    <div class="card-body">
+        <h5 class="card-title">Card Title</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, quisquam. Doloribus, voluptate. Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet quibusdam modi saepe, debitis repellat unde laborum similique eveniet quaerat, possimus molestias nihil provident consequuntur deserunt. Veritatis, veniam. Quas, adipisci debitis.</voluptate></p>
+    </div>
+    </div>
+
+    <div class="container">
+    <div class="card my-3" style="max-width: 520px;">
+        <div class="row g-0">
+            <div  class="col-md-4">
+                <img class="img-fluid" src="https://plus.unsplash.com/premium_photo-1669748156838-33fda144e8dd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YmVhdXRpZnVsJTIwbmF0dXJlfGVufDB8fDB8fHww" alt="Card image cap" width="100%" height="100%">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">Card Title</h5>
+                    <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+                    <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    
+    <div class="container">
+    <div class="card border-secondary mb-3" style="max-width: 18rem;">
+        <div class="card-header">Header</div>
+        <div class="card-body text-secondary">
+            <h5 class="card-title" style="color: rgba(60, 177, 210);">Primary card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+        </div>
+    </div>
+    </div>
+    <div class="container">
+    <div class="card border-secondary mb-3" style="max-width: 18rem;">
+        <div class="card-header">Header</div>
+        <div class="card-body text-secondary">
+            <h5 class="card-title" style="color: rgba(60, 177, 210);">Secondary card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+        </div>
+    </div>
+    </div>
+    <script src="https://unpkg.com/@popperjs/core@2.4.0/dist/umd/popper.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+</body>
+</html>
